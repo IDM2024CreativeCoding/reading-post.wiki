@@ -23,16 +23,13 @@ If (one second is gone){
 If (one hour is filled){
 	Empty container, container height is back is zero.
 }
-
 (3) Sandstorm, also as a reminder to protect the environment 
 If (one second is gone){
 Create a new sand point and add it into sand groups already existed
 }
-
 If (screen is full or max amount fulfilled){
 Remove some particles
 }
-
 For (particles exist){
 	Random positions are given to each particle
 }

@@ -4,7 +4,14 @@ Besides, I kept the design minimal, with soft pink petals and a yellow center so
 
 This is my final result at different times:
 
-4:00PM 5:30PM 6:00PM 10:00PM
+4:00PM
 
 <img width="698" alt="Screenshot 2024-10-10 at 3 59 18 PM" src="https://github.com/user-attachments/assets/a1cf42c4-aed6-488c-82a6-1e66b6f9760e">
 
+5:30PM 
+
+
+6:00PM 
+
+
+10:00PM

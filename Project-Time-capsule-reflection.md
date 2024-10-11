@@ -20,7 +20,7 @@ This is my final result at different times:
 
 <img width="701" alt="Screenshot 2024-10-10 at 7 02 45 PM" src="https://github.com/user-attachments/assets/f195696b-3fcc-4d9f-94bb-b64119324389">
 
-8:00PM
+7:55PM
 
 <img width="701" alt="Screenshot 2024-10-10 at 7 55 27 PM" src="https://github.com/user-attachments/assets/525d6265-d129-4772-aa5b-2192e94f1056">
 

@@ -3,6 +3,7 @@ This project was about creating a simple, real-time-based animation of a lotus f
 Besides, I kept the design minimal, with soft pink petals and a yellow center so that the focus would be on the movement. Overall, this project helped me understand how to use time as a driver for animation and handle symmetry in design. It’s a simple start, but it captures the feeling of a “living” flower.
 
 This is my final result at different times:
+
 This flower opens gradually from 7 AM to 10 AM, stays fully open throughout the afternoon, and then begins closing from 5 PM to 8 PM, remaining closed during the night.
 
 4:00PM

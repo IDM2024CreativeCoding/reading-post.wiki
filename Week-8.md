@@ -10,6 +10,7 @@ Another point that surprised me was that most car safety tests use male bodies a
 What stood out most, though, was how the speaker didn’t stop at designing solutions — she kept thinking about the issue and took action to influence broader societal change. This isn’t just about art or design; she’s genuinely working to help women and make a difference, which is incredibly inspiring.
 
 
+
 **Reading 1: Catherine D’Ignazio and Lauren F. Klein, “On Rational, Scientific, Objective Viewpoints from Mythical, Imaginary, Impossible Standpoints,” in Data Feminism (Cambridge, MA: MIT Press, 2020). [Link.](https://data-feminism.mitpress.mit.edu/pub/5evfe9yd/release/5)**
 
 
